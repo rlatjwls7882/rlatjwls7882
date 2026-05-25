@@ -6,8 +6,6 @@
 ## 👋 About Me
 I am a Computer Engineering student at **Sejong University** with strong interests in **algorithms**, **competitive programming**, and **backend development**.  
 
-🔗 About: https://rlatjwls7882.github.io/about/
-
 ## 🏆 Highlights
 - 🧠 **ICPC Asia Seoul Regional Participant** (2024, 2025)
 - 🥇 **TOSC 2025 — Grand Prize**
@@ -102,45 +100,4 @@ Reusable Competitive Programming Template.
 
 
 ## 📅 Activities
-
-### 2026
-<details>
-<summary>펼쳐보기</summary>
-  
-- (진행중) SJUPC 2026 주최 및 출제
-- (2026-05-30) 경희대학교 2026 봄 프로그래밍 경시대회 (KHSPC) 문제 검수
-- (2026-05-25) 2026 대구과학고등학교 프로그래밍 대회 (DSPC) 문제 검수
-- (2026-05-17) [제4회 서울대학교 SCSC 프로그래밍 경시대회 (SCPC) Div. 2](https://atcoder.jp/contests/scpc2026-div2) (26th)
-- (2026-05-09) [2026 부산대학교 프로그래밍 대회 (PNUPC)](https://cse.pusan.ac.kr/bbs/cse/2055/1434870/artclView.do) 문제 검수
-- (2026-02-22) [월간 향유회 1-2월 대회](https://www.acmicpc.net/contest/view/1652) (16th)
-- (2026-01-24) [Semi-Game Cup 4 : Grand Final](https://www.acmicpc.net/contest/view/1639) (57th)
-- (2026-01-17) [2025 고려대학교 프로그래밍 경시대회 (KCPC) Div. 1](https://www.acmicpc.net/contest/view/1644) (47th)
-</details>
-
-### 2025
-<details>
-<summary>펼쳐보기</summary>
-  
-- (2025-11-23) [2025 건국대학교 프로그래밍 경진대회 (KUPC)](https://www.acmicpc.net/contest/view/1588) 문제 검수
-- (2025-11-22) [ICPC Asia Seoul Regional](https://icpckorea.org/2025-seoul/regional) (51st)
-- (2025-11-08) [제10회 SW코딩경시대회 (TOSC)](https://do.sejong.ac.kr/ko/mypage/programs/view/3897/description) (Grand Prize)
-- (2025-10-11) [ICPC Asia Seoul Regional First Round](https://icpckorea.org/2025-seoul/preliminary) (72nd)
-- (2025-08-23) [제7회 고려대학교 MatKor Cup: 2025 Summer, The FinAL](https://www.acmicpc.net/contest/view/1536) (38th)
-- (2025-07-12) [UCPC 예선](https://www.acmicpc.net/contest/view/1525) (63rd)
-- (2025-05-23) Interface 2025 Hackathon
-- (2025-05-17) [제3회 서울대학교 SCSC 프로그래밍 경시대회 (SCPC) Div. 2](https://www.acmicpc.net/contest/view/1471) (38th)
-- (2025-05-10) [월간 향유회 4-5월 대회](https://www.acmicpc.net/contest/view/1482) (26th)
-</details>
-
-### 2024
-<details>
-<summary>펼쳐보기</summary>
-  
-- (2024-11-26) [제9회 SW코딩경시대회 (TOSC)](https://do.sejong.ac.kr/ko/mypage/programs/view/3469/description) (Third Prize)
-- (2024-11-23) [ICPC Asia Seoul Regional](https://icpckorea.org/2024-seoul/regional) (54th)
-- (2024-10-26) [ICPC Asia Seoul Regional First Round](https://icpckorea.org/2024-seoul/preliminary) (56th)
-- (2024-09-20) [제2회 한양대학교·세종대학교 연합 프로그래밍 대회 (HSPC) Beginner](https://www.acmicpc.net/contest/view/1371) (2nd)
-- (2024-09-08) [제5회 고려대학교 MatKor Cup: 2024 Summer/Fall](https://www.acmicpc.net/contest/view/1324) (30th)
-- (2024-07-13) [UCPC 예선](https://www.acmicpc.net/contest/view/1310) (76th)
-- (2024-05-25) [제2회 서울대학교 SCSC 프로그래밍 경시대회 (SCPC) Div. 2](https://www.acmicpc.net/contest/view/1303) (75th)
-</details>
+🔗 Activities: https://rlatjwls7882.github.io/about/#career
