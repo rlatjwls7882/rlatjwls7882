@@ -12,13 +12,14 @@ I am a Computer Engineering student at **Sejong University** with strong interes
 - 🥉 **TOSC 2024 — Third Prize**
 - 🥈 **HSPC Beginner — 2nd Place**
 
+## 📅 Activities
+🔗 [View full contest history and activities](https://rlatjwls7882.github.io/about/)
 
 ## 🧠 Competitive Programming
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=rlatjwls3333)](https://solved.ac/rlatjwls3333/)
 [![mazandi profile](http://mazandi.herokuapp.com/api?handle=rlatjwls3333&theme=dark)](https://solved.ac/rlatjwls3333/)  
 [![CodeForces Profile](https://cf.leed.at?id=rlatjwls7882)](https://codeforces.com/profile/rlatjwls7882)
 [![Atcoder Profile](https://atcoder-badge.kro.kr?id=rlatjwls7882)](https://atcoder.jp/users/rlatjwls7882)
-
 
 ## 🚀 Featured Projects
 
@@ -40,8 +41,8 @@ Spring Boot based blog platform deployed on VPS.
 Reusable Competitive Programming Template.  
 🔗 https://github.com/rlatjwls7882/Template
 
-
 ## 🧰 Tech Stack
+
 ### Languages
 <p>
   <img alt="Java" src="https://img.shields.io/badge/Java-FF9A00?style=flat-square&logo=openjdk&logoColor=white">
@@ -97,7 +98,3 @@ Reusable Competitive Programming Template.
   <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=rlatjwls7882&show_icons=true&theme=tokyonight"/>
   <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rlatjwls7882&layout=compact&theme=tokyonight"/>
 </p>
-
-
-## 📅 Activities
-🔗 [View full contest history and activities](https://rlatjwls7882.github.io/about/)
