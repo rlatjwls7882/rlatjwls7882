@@ -26,9 +26,9 @@ I am a Computer Engineering student at **Sejong University** with strong interes
 
 ## 🚀 Featured Projects
 
-### 📝 Baekjoon Solutions
-Archive of 5000+ solved problems.  
-🔗 https://github.com/rlatjwls7882/Baekjoon  
+### 🧩 Problem Solving
+Personal archive of solutions from BOJ, Codeforces, Jungol, and more.  
+🔗 https://github.com/rlatjwls7882/Problem-Solving
 
 ### 🌐 OJ System
 Spring Boot based OJ system deployed on VPS.  
