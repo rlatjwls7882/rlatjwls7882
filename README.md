@@ -17,10 +17,6 @@ I am a Computer Engineering student at **Sejong University** with strong interes
 - 🥉 **TOSC 2024 — Third Prize**
 - 🥈 **HSPC Beginner — 2nd Place**
 
-## 📅 Activities
-
-🔗 [Career](https://rlatjwls7882.github.io/about/#career) · [Contests](https://rlatjwls7882.github.io/about/#contests) · [Operations](https://rlatjwls7882.github.io/about/#operations)
-
 ## 🧠 Competitive Programming
 
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=rlatjwls3333)](https://solved.ac/rlatjwls3333/)
