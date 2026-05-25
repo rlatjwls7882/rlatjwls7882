@@ -6,11 +6,13 @@
 ## 👋 About Me
 I am a Computer Engineering student at **Sejong University** with strong interests in **algorithms**, **competitive programming**, and **backend development**.  
 
+
 ## 🏆 Highlights
 - 🧠 **ICPC Asia Seoul Regional Participant** (2024, 2025)
 - 🥇 **TOSC 2025 — Grand Prize**
 - 🥉 **TOSC 2024 — Third Prize**
 - 🥈 **HSPC Beginner — 2nd Place**
+
 
 ## 🧠 Competitive Programming
 🔎 [User Contest History](https://clist.by/coder/rlatjwls7882)
@@ -19,6 +21,7 @@ I am a Computer Engineering student at **Sejong University** with strong interes
 [![mazandi profile](http://mazandi.herokuapp.com/api?handle=rlatjwls3333&theme=dark)](https://solved.ac/rlatjwls3333/)  
 [![CodeForces Profile](https://cf.leed.at?id=rlatjwls7882)](https://codeforces.com/profile/rlatjwls7882)
 [![Atcoder Profile](https://atcoder-badge.kro.kr?id=rlatjwls7882)](https://atcoder.jp/users/rlatjwls7882)
+
 
 ## 🚀 Featured Projects
 
@@ -39,6 +42,7 @@ Spring Boot based blog platform deployed on VPS.
 ### 📦 Competitive Programming Template
 Reusable Competitive Programming Template.  
 🔗 https://github.com/rlatjwls7882/Template
+
 
 ## 🧰 Tech Stack
 ### Languages
@@ -96,6 +100,7 @@ Reusable Competitive Programming Template.
   <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=rlatjwls7882&show_icons=true&theme=tokyonight"/>
   <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rlatjwls7882&layout=compact&theme=tokyonight"/>
 </p>
+
 
 ## 📅 Activities
 
