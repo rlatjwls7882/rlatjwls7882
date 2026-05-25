@@ -100,4 +100,4 @@ Reusable Competitive Programming Template.
 
 
 ## 📅 Activities
-🔗 Activities: https://rlatjwls7882.github.io/about/#career
+🔗 [View full contest history and activities](https://rlatjwls7882.github.io/about/)
