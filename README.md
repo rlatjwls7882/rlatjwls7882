@@ -13,6 +13,7 @@ I am a Computer Engineering student at **Sejong University** with strong interes
 ## 🏆 Highlights
 
 - 🧠 **ICPC Asia Seoul Regional Participant** (2024, 2025)
+- 🧠 **UCPC Asia Final Participant** (2026)
 - 🥇 **TOSC 2025 — Grand Prize**
 - 🥉 **TOSC 2024 — Third Prize**
 - 🥈 **HSPC Beginner — 2nd Place**
