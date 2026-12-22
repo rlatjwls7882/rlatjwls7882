@@ -1,7 +1,7 @@
 # Seojin Kim
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=40&pause=1500&duration=4000&color=36BCF7&center=true&vCenter=true&width=1000&lines=Competitive+Programmer+%C2%B7+Backend+Developer">
+  <img alt="Competitive Programmer · Backend Developer" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=40&pause=1500&duration=4000&color=36BCF7&center=true&vCenter=true&width=1000&lines=Competitive+Programmer+%C2%B7+Backend+Developer">
 </p>
 
 ## 👋 About Me
@@ -41,11 +41,6 @@ Spring Boot based online judge system deployed on VPS.
 
 Spring Boot based personal blog platform deployed on VPS.  
 🔗 [Repository](https://github.com/rlatjwls7882/projectbpm) · [Service](https://projectbpm.kro.kr)
-
-### 📦 Competitive Programming Template
-
-Reusable competitive programming template.  
-🔗 [Repository](https://github.com/rlatjwls7882/Template)
 
 ## 🧰 Tech Stack
 
@@ -109,6 +104,6 @@ Reusable competitive programming template.
 ## 📊 GitHub Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=rlatjwls7882&show_icons=true&theme=tokyonight"/>
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rlatjwls7882&layout=compact&theme=tokyonight"/>
+  <img alt="GitHub activity" height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=rlatjwls7882&show_icons=true&theme=tokyonight"/>
+  <img alt="Most used languages" height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rlatjwls7882&layout=compact&theme=tokyonight"/>
 </p>
